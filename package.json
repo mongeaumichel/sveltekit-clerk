@@ -1,0 +1,20 @@
+{
+  "name": "sveltekit-clerk-csp-repro",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "@sveltejs/adapter-auto": "^7.0.1",
+    "@sveltejs/kit": "^2.55.0",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "svelte": "^5.55.0",
+    "svelte-clerk": "^1.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.2"
+  }
+}
